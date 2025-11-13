@@ -1,0 +1,2 @@
+mkdir -p out/ work/notes/
+grep -Ei 'ERROR|WARN' data/logs/system.log > out/warn_err.txt
