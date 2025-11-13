@@ -1,2 +1,4 @@
 mkdir -p out/ work/notes/
 grep -Ei 'ERROR|WARN' data/logs/system.log > out/warn_err.txt
+git commit -m Zad1. utworzenie katalogów i wypisanie ERROR/WARN z system.log do warn_err.txt
+tr -cs '[:alnum:]' '\n' < data/lorem.txt | tr '[:upper:]' '[:lower:]' | sort | uniq -c | sort -nr | head -10 > out/top_words_lorem.txt
